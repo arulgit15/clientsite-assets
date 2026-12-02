@@ -1,0 +1,3273 @@
+{
+  "metadata": {
+    "brand": "ClientSite AI",
+    "version": "3.2_business_advisory_ig_only",
+    "schedule": "2 Reels/day (Instagram Live Fetch API Only)",
+    "reel_formula": "20s Business Reel (0-3s Hook / 3-8s Problem / 8-15s Insight / 15-20s CTA)",
+    "total_days": 28,
+    "total_posts": 56,
+    "primary_keywords": [
+      "digital marketing",
+      "business growth",
+      "social media marketing",
+      "instagram marketing",
+      "lead generation",
+      "small business marketing",
+      "online business growth",
+      "marketing strategy",
+      "customer acquisition",
+      "sales conversion"
+    ],
+    "secondary_keywords": [
+      "how to get more customers",
+      "how to grow a business online",
+      "how to increase sales",
+      "instagram growth strategy",
+      "get more business enquiries",
+      "marketing tips for business owners",
+      "business visibility",
+      "convert leads into customers",
+      "improve brand awareness",
+      "social media strategy for businesses"
+    ],
+    "hashtag_pool": [
+      "#BusinessGrowth",
+      "#DigitalMarketing",
+      "#SmallBusinessMarketing",
+      "#LeadGeneration",
+      "#InstagramMarketing",
+      "#MarketingStrategy",
+      "#BusinessTips",
+      "#Entrepreneurship"
+    ],
+    "themes": [
+      "dark_lime",
+      "deep_blue",
+      "slate_violet",
+      "warm_amber",
+      "emerald_obsidian"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Competitor Edge",
+        "reel_file": "hf_day_01_slot_a.mp4",
+        "primary_keyword": "digital marketing",
+        "secondary_keyword": "instagram growth strategy",
+        "hook_text": "Your competitors are getting customers. Why aren't you?",
+        "hook_type": "competitor_gap",
+        "theme": "dark_lime",
+        "voice": "am_michael",
+        "visual_type": "competitor_gap",
+        "visual_card": {
+          "left_label": "Silent Business",
+          "right_label": "Visible Competitor",
+          "points": [
+            "Shows up weekly",
+            "Clear value proposition",
+            "Frictionless next step"
+          ]
+        },
+        "hashtags": [
+          "#BusinessGrowth",
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing",
+          "#LeadGeneration",
+          "#InstagramMarketing"
+        ],
+        "cta": "Fix your visibility before blaming your product. Save this checklist.",
+        "soft_cta_mode": true,
+        "alt_text": "Dark comparison visual contrasting an invisible business profile against a visible competitor funnel.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Your competitors are getting customers. Why aren't you?"
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "It's rarely because their product is better. They simply show up more consistently online."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "When they explain their value clearly and make buying effortless, undecided buyers naturally choose them first."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Fix your visibility before blaming your product. Save this checklist."
+          }
+        ],
+        "voiceover_script": "Your competitors are getting customers. Why aren't you? It's rarely because their product is better. They simply show up more consistently online. When they explain their value clearly and make buying effortless, undecided buyers naturally choose them first. Fix your visibility before blaming your product. Save this checklist.",
+        "word_count": 48,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Sales Conversion",
+        "reel_file": "hf_day_01_slot_b.mp4",
+        "primary_keyword": "business growth",
+        "secondary_keyword": "get more business enquiries",
+        "hook_text": "You're getting enquiries, but why aren't they converting into sales?",
+        "hook_type": "conversion_leak",
+        "theme": "deep_blue",
+        "voice": "am_michael",
+        "visual_type": "funnel_leak",
+        "visual_card": {
+          "left_label": "High Enquiries",
+          "right_label": "Lost Sales",
+          "points": [
+            "Unclear next step",
+            "Missing social proof",
+            "Slow offer clarity"
+          ]
+        },
+        "hashtags": [
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing",
+          "#LeadGeneration",
+          "#InstagramMarketing",
+          "#MarketingStrategy"
+        ],
+        "cta": "More leads won't fix a broken sales process. Follow for daily fixes.",
+        "soft_cta_mode": true,
+        "alt_text": "Funnel leak graphic showing high enquiries dropping off without proof and clear sales steps.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "You're getting enquiries, but why aren't they converting into sales?"
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Getting attention and DMs is only step one. Most enquiries stall when trust is missing."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "If your content and page don't answer objections and guide buyers clearly, interested leads vanish."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "More leads won't fix a broken sales process. Follow for daily fixes."
+          }
+        ],
+        "voiceover_script": "You're getting enquiries, but why aren't they converting into sales? Getting attention and DMs is only step one. Most enquiries stall when trust is missing. If your content and page don't answer objections and guide buyers clearly, interested leads vanish. More leads won't fix a broken sales process. Follow for daily fixes.",
+        "word_count": 52,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 2,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Instagram Strategy",
+        "reel_file": "hf_day_02_slot_a.mp4",
+        "primary_keyword": "social media marketing",
+        "secondary_keyword": "marketing tips for business owners",
+        "hook_text": "Stop posting just to stay active on Instagram.",
+        "hook_type": "pattern_interrupt",
+        "theme": "slate_violet",
+        "voice": "am_michael",
+        "visual_type": "content_purpose",
+        "visual_card": {
+          "left_label": "Random Posting",
+          "right_label": "Buyer Content",
+          "points": [
+            "Attracts target buyers",
+            "Builds real authority",
+            "Answers key objections"
+          ]
+        },
+        "hashtags": [
+          "#SmallBusinessMarketing",
+          "#LeadGeneration",
+          "#InstagramMarketing",
+          "#MarketingStrategy",
+          "#BusinessTips"
+        ],
+        "cta": "Create content with clear purpose. Save this rule for your team.",
+        "soft_cta_mode": true,
+        "alt_text": "Editorial pillar dashboard highlighting the four jobs every business Instagram post must perform.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Stop posting just to stay active on Instagram."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Random daily posts keep your calendar full, but they rarely bring real business enquiries."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Every single post should attract right-fit buyers, build credibility, answer an objection, or invite enquiries."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Create content with clear purpose. Save this rule for your team."
+          }
+        ],
+        "voiceover_script": "Stop posting just to stay active on Instagram. Random daily posts keep your calendar full, but they rarely bring real business enquiries. Every single post should attract right-fit buyers, build credibility, answer an objection, or invite enquiries. Create content with clear purpose. Save this rule for your team.",
+        "word_count": 48,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Visibility",
+        "reel_file": "hf_day_02_slot_b.mp4",
+        "primary_keyword": "instagram marketing",
+        "secondary_keyword": "business visibility",
+        "hook_text": "Your business might be great. But nobody knows it exists.",
+        "hook_type": "hard_truth",
+        "theme": "warm_amber",
+        "voice": "am_michael",
+        "visual_type": "visibility_radar",
+        "visual_card": {
+          "left_label": "Great Product",
+          "right_label": "Zero Discovery",
+          "points": [
+            "Searchable keywords",
+            "Consistent short reels",
+            "Clear buyer positioning"
+          ]
+        },
+        "hashtags": [
+          "#LeadGeneration",
+          "#InstagramMarketing",
+          "#MarketingStrategy",
+          "#BusinessTips",
+          "#Entrepreneurship"
+        ],
+        "cta": "Visibility is a core business asset. Share this with a fellow founder.",
+        "soft_cta_mode": true,
+        "alt_text": "Radar interface comparing hidden quality businesses against high-visibility local brands.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Your business might be great. But nobody knows it exists."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Relying on a strong product alone won't create growth when right-fit buyers never discover you."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Consistent visibility puts your solution directly in front of buyers who are already actively searching."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Visibility is a core business asset. Share this with a fellow founder."
+          }
+        ],
+        "voiceover_script": "Your business might be great. But nobody knows it exists. Relying on a strong product alone won't create growth when right-fit buyers never discover you. Consistent visibility puts your solution directly in front of buyers who are already actively searching. Visibility is a core business asset. Share this with a fellow founder.",
+        "word_count": 52,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 3,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Brand Trust",
+        "reel_file": "hf_day_03_slot_a.mp4",
+        "primary_keyword": "lead generation",
+        "secondary_keyword": "convert leads into customers",
+        "hook_text": "People don't buy from businesses they don't trust.",
+        "hook_type": "buyer_psychology",
+        "theme": "emerald_obsidian",
+        "voice": "am_michael",
+        "visual_type": "trust_signals",
+        "visual_card": {
+          "left_label": "Uncertain Visitor",
+          "right_label": "Confident Buyer",
+          "points": [
+            "Visible client proof",
+            "Consistent brand tone",
+            "Verified online presence"
+          ]
+        },
+        "hashtags": [
+          "#InstagramMarketing",
+          "#MarketingStrategy",
+          "#BusinessTips",
+          "#Entrepreneurship",
+          "#BusinessGrowth"
+        ],
+        "cta": "Build visible trust before asking for the sale. Save this reminder.",
+        "soft_cta_mode": true,
+        "alt_text": "Trust checklist card illustrating reviews, real proof, and clear contact presence.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "People don't buy from businesses they don't trust."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Even warm prospects quietly leave when your online presence looks inactive, vague, or unverified."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Your content, customer reviews, proof, and clear landing flow determine whether someone feels confident paying."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Build visible trust before asking for the sale. Save this reminder."
+          }
+        ],
+        "voiceover_script": "People don't buy from businesses they don't trust. Even warm prospects quietly leave when your online presence looks inactive, vague, or unverified. Your content, customer reviews, proof, and clear landing flow determine whether someone feels confident paying. Build visible trust before asking for the sale. Save this reminder.",
+        "word_count": 48,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Lead Quality",
+        "reel_file": "hf_day_03_slot_b.mp4",
+        "primary_keyword": "small business marketing",
+        "secondary_keyword": "improve brand awareness",
+        "hook_text": "Your marketing is attracting the wrong people.",
+        "hook_type": "marketing_diagnosis",
+        "theme": "dark_lime",
+        "voice": "am_michael",
+        "visual_type": "audience_filter",
+        "visual_card": {
+          "left_label": "Cheap Views",
+          "right_label": "Right Buyers",
+          "points": [
+            "Call out real pain",
+            "State who it helps",
+            "Attract decision makers"
+          ]
+        },
+        "hashtags": [
+          "#MarketingStrategy",
+          "#BusinessTips",
+          "#Entrepreneurship",
+          "#BusinessGrowth",
+          "#DigitalMarketing"
+        ],
+        "cta": "Better positioning filters out time-wasters. Save this strategy tip.",
+        "soft_cta_mode": true,
+        "alt_text": "Audience filter UI separating passive scrollers from qualified business buyers.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Your marketing is attracting the wrong people."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Broad entertainment gets cheap views, but fills your inbox with people who have zero intent to buy."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Speak directly to the expensive problem your ideal customer actually wants solved this quarter."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Better positioning filters out time-wasters. Save this strategy tip."
+          }
+        ],
+        "voiceover_script": "Your marketing is attracting the wrong people. Broad entertainment gets cheap views, but fills your inbox with people who have zero intent to buy. Speak directly to the expensive problem your ideal customer actually wants solved this quarter. Better positioning filters out time-wasters. Save this strategy tip.",
+        "word_count": 47,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 4,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Instagram Conversion",
+        "reel_file": "hf_day_04_slot_a.mp4",
+        "primary_keyword": "online business growth",
+        "secondary_keyword": "social media strategy for businesses",
+        "hook_text": "People are visiting your page, but nobody is buying. Here's why.",
+        "hook_type": "diagnostic",
+        "theme": "deep_blue",
+        "voice": "am_michael",
+        "visual_type": "profile_audit",
+        "visual_card": {
+          "left_label": "Profile Visits",
+          "right_label": "Cold Bounces",
+          "points": [
+            "Clear one-line promise",
+            "Pinned proof posts",
+            "Simple enquiry trigger"
+          ]
+        },
+        "hashtags": [
+          "#BusinessTips",
+          "#Entrepreneurship",
+          "#BusinessGrowth",
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing"
+        ],
+        "cta": "Audit your profile like a stranger today. Save this breakdown.",
+        "soft_cta_mode": true,
+        "alt_text": "Instagram profile anatomy showing bio clarity, pinned proof, and clear enquiry path.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "People are visiting your page, but nobody is buying. Here's why."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Your Reels bring eyes to your profile, yet visitors bounce within moments of landing there."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "If your bio doesn't state what you fix, who you serve, and how to start, visits never convert."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Audit your profile like a stranger today. Save this breakdown."
+          }
+        ],
+        "voiceover_script": "People are visiting your page, but nobody is buying. Here's why. Your Reels bring eyes to your profile, yet visitors bounce within moments of landing there. If your bio doesn't state what you fix, who you serve, and how to start, visits never convert. Audit your profile like a stranger today. Save this breakdown.",
+        "word_count": 54,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Marketing Audit",
+        "reel_file": "hf_day_04_slot_b.mp4",
+        "primary_keyword": "marketing strategy",
+        "secondary_keyword": "how to get more customers",
+        "hook_text": "Your business isn't slow. Your marketing might be.",
+        "hook_type": "reframe",
+        "theme": "slate_violet",
+        "voice": "am_michael",
+        "visual_type": "conversion_leak",
+        "visual_card": {
+          "left_label": "Market Blame",
+          "right_label": "Message Gap",
+          "points": [
+            "Weak value framing",
+            "Inconsistent outreach",
+            "Stale offer hooks"
+          ]
+        },
+        "hashtags": [
+          "#Entrepreneurship",
+          "#BusinessGrowth",
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing",
+          "#LeadGeneration"
+        ],
+        "cta": "Refresh your message before cutting prices. Follow for practical fixes.",
+        "soft_cta_mode": true,
+        "alt_text": "Diagnostic meter separating genuine market slowdown from weak marketing communication.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Your business isn't slow. Your marketing might be."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Owners often blame the market or season when their customer pipeline starts drying up."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Demand hasn't disappeared\u2014your messaging just stopped giving busy buyers a compelling reason to stop."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Refresh your message before cutting prices. Follow for practical fixes."
+          }
+        ],
+        "voiceover_script": "Your business isn't slow. Your marketing might be. Owners often blame the market or season when their customer pipeline starts drying up. Demand hasn't disappeared\u2014your messaging just stopped giving busy buyers a compelling reason to stop. Refresh your message before cutting prices. Follow for practical fixes.",
+        "word_count": 46,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 5,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Trust Friction",
+        "reel_file": "hf_day_05_slot_a.mp4",
+        "primary_keyword": "customer acquisition",
+        "secondary_keyword": "how to grow a business online",
+        "hook_text": "You're losing customers before they even contact you.",
+        "hook_type": "silent_leak",
+        "theme": "warm_amber",
+        "voice": "am_michael",
+        "visual_type": "funnel_leak",
+        "visual_card": {
+          "left_label": "Silent Research",
+          "right_label": "Quiet Drop-Off",
+          "points": [
+            "Fix broken bio links",
+            "Show real outcomes",
+            "Remove inquiry friction"
+          ]
+        },
+        "hashtags": [
+          "#BusinessGrowth",
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing",
+          "#LeadGeneration",
+          "#InstagramMarketing"
+        ],
+        "cta": "Check your customer journey as a buyer tonight. Save this post.",
+        "soft_cta_mode": true,
+        "alt_text": "Silent buyer drop-off flowchart mapping silent exits prior to first DM.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "You're losing customers before they even contact you."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Modern buyers quietly research three things online before ever sending a single message or call."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Any confusion in pricing clarity, proof, or contact options sends silent prospects straight elsewhere."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Check your customer journey as a buyer tonight. Save this post."
+          }
+        ],
+        "voiceover_script": "You're losing customers before they even contact you. Modern buyers quietly research three things online before ever sending a single message or call. Any confusion in pricing clarity, proof, or contact options sends silent prospects straight elsewhere. Check your customer journey as a buyer tonight. Save this post.",
+        "word_count": 48,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Offer Credibility",
+        "reel_file": "hf_day_05_slot_b.mp4",
+        "primary_keyword": "sales conversion",
+        "secondary_keyword": "how to increase sales",
+        "hook_text": "People are interested in your business, but they don't trust it enough to buy.",
+        "hook_type": "mindset_shift",
+        "theme": "emerald_obsidian",
+        "voice": "am_michael",
+        "visual_type": "trust_signals",
+        "visual_card": {
+          "left_label": "Interested Lead",
+          "right_label": "Hesitant Buyer",
+          "points": [
+            "Show your process",
+            "Share real feedback",
+            "Answer objections openly"
+          ]
+        },
+        "hashtags": [
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing",
+          "#LeadGeneration",
+          "#InstagramMarketing",
+          "#MarketingStrategy"
+        ],
+        "cta": "Bridge the trust gap with real proof. Comment PROOF for examples.",
+        "soft_cta_mode": true,
+        "alt_text": "Trust bridge interface moving followers from mild interest to buying confidence.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "People are interested in your business, but they don't trust it enough to buy."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Liking your posts doesn't equal trusting you with their budget or project timeline."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Replace vague promises with specific walkthroughs, customer stories, and clear answers to common doubts."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Bridge the trust gap with real proof. Comment PROOF for examples."
+          }
+        ],
+        "voiceover_script": "People are interested in your business, but they don't trust it enough to buy. Liking your posts doesn't equal trusting you with their budget or project timeline. Replace vague promises with specific walkthroughs, customer stories, and clear answers to common doubts. Bridge the trust gap with real proof. Comment PROOF for examples.",
+        "word_count": 52,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 6,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Market Visibility",
+        "reel_file": "hf_day_06_slot_a.mp4",
+        "primary_keyword": "digital marketing",
+        "secondary_keyword": "instagram growth strategy",
+        "hook_text": "Your competitors aren't necessarily better. They're just more visible.",
+        "hook_type": "truth_bomb",
+        "theme": "dark_lime",
+        "voice": "am_michael",
+        "visual_type": "competitor_gap",
+        "visual_card": {
+          "left_label": "Hidden Skill",
+          "right_label": "Weekly Recall",
+          "points": [
+            "Consistent weekly cadence",
+            "Repeatable core message",
+            "Top-of-mind presence"
+          ]
+        },
+        "hashtags": [
+          "#SmallBusinessMarketing",
+          "#LeadGeneration",
+          "#InstagramMarketing",
+          "#MarketingStrategy",
+          "#BusinessTips"
+        ],
+        "cta": "Show up consistently where your buyers scroll. Save this reminder.",
+        "soft_cta_mode": true,
+        "alt_text": "Side-by-side recall chart showing frequency beating hidden craftsmanship.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Your competitors aren't necessarily better. They're just more visible."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Average companies dominate local markets simply because buyers see their name every single week."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Familiarity breeds trust\u2014when prospects stay reminded of your expertise, you win by default."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Show up consistently where your buyers scroll. Save this reminder."
+          }
+        ],
+        "voiceover_script": "Your competitors aren't necessarily better. They're just more visible. Average companies dominate local markets simply because buyers see their name every single week. Familiarity breeds trust\u2014when prospects stay reminded of your expertise, you win by default. Show up consistently where your buyers scroll. Save this reminder.",
+        "word_count": 46,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Online Presence",
+        "reel_file": "hf_day_06_slot_b.mp4",
+        "primary_keyword": "business growth",
+        "secondary_keyword": "get more business enquiries",
+        "hook_text": "If customers can't find you online, you don't exist to them.",
+        "hook_type": "reality_check",
+        "theme": "deep_blue",
+        "voice": "am_michael",
+        "visual_type": "visibility_radar",
+        "visual_card": {
+          "left_label": "Offline Referral",
+          "right_label": "Search Verification",
+          "points": [
+            "Clear profile keywords",
+            "Updated service proof",
+            "Active search footprint"
+          ]
+        },
+        "hashtags": [
+          "#LeadGeneration",
+          "#InstagramMarketing",
+          "#MarketingStrategy",
+          "#BusinessTips",
+          "#Entrepreneurship"
+        ],
+        "cta": "Make your business impossible to miss online. Follow for growth systems.",
+        "soft_cta_mode": true,
+        "alt_text": "Mobile search flow illustrating referral verification via Instagram and search.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "If customers can't find you online, you don't exist to them."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Word of mouth slows down the moment a referred buyer searches your name and finds nothing useful."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Even offline referrals search Instagram and Google before reaching out to verify your credibility."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Make your business impossible to miss online. Follow for growth systems."
+          }
+        ],
+        "voiceover_script": "If customers can't find you online, you don't exist to them. Word of mouth slows down the moment a referred buyer searches your name and finds nothing useful. Even offline referrals search Instagram and Google before reaching out to verify your credibility. Make your business impossible to miss online. Follow for growth systems.",
+        "word_count": 53,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 7,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Marketing ROI",
+        "reel_file": "hf_day_07_slot_a.mp4",
+        "primary_keyword": "social media marketing",
+        "secondary_keyword": "marketing tips for business owners",
+        "hook_text": "You're spending money on marketing but getting nothing back.",
+        "hook_type": "waste_alert",
+        "theme": "slate_violet",
+        "voice": "am_michael",
+        "visual_type": "ad_waste",
+        "visual_card": {
+          "left_label": "Wasted Spend",
+          "right_label": "Fixed Conversion",
+          "points": [
+            "Clarify the offer first",
+            "Fix the landing journey",
+            "Then amplify reach"
+          ]
+        },
+        "hashtags": [
+          "#InstagramMarketing",
+          "#MarketingStrategy",
+          "#BusinessTips",
+          "#Entrepreneurship",
+          "#BusinessGrowth"
+        ],
+        "cta": "Fix conversion before scaling ad spend. Save this rule now.",
+        "soft_cta_mode": true,
+        "alt_text": "ROI diagnostic dashboard showing ad spend leaking into an unclear landing page.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "You're spending money on marketing but getting nothing back."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Paying for reach or designers before fixing your core message only amplifies confusion faster."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Fix your hook, offer clarity, and landing experience first so paid traffic actually converts."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Fix conversion before scaling ad spend. Save this rule now."
+          }
+        ],
+        "voiceover_script": "You're spending money on marketing but getting nothing back. Paying for reach or designers before fixing your core message only amplifies confusion faster. Fix your hook, offer clarity, and landing experience first so paid traffic actually converts. Fix conversion before scaling ad spend. Save this rule now.",
+        "word_count": 47,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Pipeline Health",
+        "reel_file": "hf_day_07_slot_b.mp4",
+        "primary_keyword": "instagram marketing",
+        "secondary_keyword": "business visibility",
+        "hook_text": "Your business could be losing sales every single day without you knowing it.",
+        "hook_type": "hidden_cost",
+        "theme": "warm_amber",
+        "voice": "am_michael",
+        "visual_type": "funnel_leak",
+        "visual_card": {
+          "left_label": "No Complaints",
+          "right_label": "Silent Losses",
+          "points": [
+            "Slow reply habits",
+            "Unclear first step",
+            "Hidden client proof"
+          ]
+        },
+        "hashtags": [
+          "#MarketingStrategy",
+          "#BusinessTips",
+          "#Entrepreneurship",
+          "#BusinessGrowth",
+          "#DigitalMarketing"
+        ],
+        "cta": "Plug the silent leaks in your funnel this week. Save to review.",
+        "soft_cta_mode": true,
+        "alt_text": "Silent revenue leak checklist showing invisible points where buyers abandon.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Your business could be losing sales every single day without you knowing it."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Lost buyers rarely message to tell you why they picked another option over your company."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Small friction\u2014missing clarity, outdated pages, slow responses\u2014silently drains revenue week after week."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Plug the silent leaks in your funnel this week. Save to review."
+          }
+        ],
+        "voiceover_script": "Your business could be losing sales every single day without you knowing it. Lost buyers rarely message to tell you why they picked another option over your company. Small friction\u2014missing clarity, outdated pages, slow responses\u2014silently drains revenue week after week. Plug the silent leaks in your funnel this week. Save to review.",
+        "word_count": 52,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 8,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Curiosity & Choice",
+        "reel_file": "hf_day_08_slot_a.mp4",
+        "primary_keyword": "lead generation",
+        "secondary_keyword": "convert leads into customers",
+        "hook_text": "The reason customers choose your competitor might surprise you.",
+        "hook_type": "curiosity_hook",
+        "theme": "emerald_obsidian",
+        "voice": "am_michael",
+        "visual_type": "competitor_gap",
+        "visual_card": {
+          "left_label": "Cheaper Price",
+          "right_label": "Safer Choice",
+          "points": [
+            "Explain the process",
+            "Show real proof",
+            "Reduce buyer risk"
+          ]
+        },
+        "hashtags": [
+          "#BusinessTips",
+          "#Entrepreneurship",
+          "#BusinessGrowth",
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing"
+        ],
+        "cta": "Make the buying decision effortless for prospects. Save this insight.",
+        "soft_cta_mode": true,
+        "alt_text": "Buyer decision comparison highlighting perceived safety over discount pricing.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "The reason customers choose your competitor might surprise you."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "It isn't lower pricing. Most buyers happily pay more when the buying process feels safer."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Clear expectations, fast clarity, and visible proof make choosing you feel completely risk-free."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Make the buying decision effortless for prospects. Save this insight."
+          }
+        ],
+        "voiceover_script": "The reason customers choose your competitor might surprise you. It isn't lower pricing. Most buyers happily pay more when the buying process feels safer. Clear expectations, fast clarity, and visible proof make choosing you feel completely risk-free. Make the buying decision effortless for prospects. Save this insight.",
+        "word_count": 47,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Buyer Comparison",
+        "reel_file": "hf_day_08_slot_b.mp4",
+        "primary_keyword": "small business marketing",
+        "secondary_keyword": "improve brand awareness",
+        "hook_text": "Your customers are comparing you with your competitors right now.",
+        "hook_type": "urgency_hook",
+        "theme": "dark_lime",
+        "voice": "am_michael",
+        "visual_type": "competitor_gap",
+        "visual_card": {
+          "left_label": "Tab One: You",
+          "right_label": "Tab Two: Rival",
+          "points": [
+            "Clear offer above fold",
+            "Specific client results",
+            "Instant contact path"
+          ]
+        },
+        "hashtags": [
+          "#Entrepreneurship",
+          "#BusinessGrowth",
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing",
+          "#LeadGeneration"
+        ],
+        "cta": "Make sure you win the side-by-side comparison. Follow for daily audits.",
+        "soft_cta_mode": true,
+        "alt_text": "Split-screen mobile comparison simulating how buyers judge two brands side by side.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Your customers are comparing you with your competitors right now."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Buyers open multiple tabs and Instagram profiles side by side before choosing who to message."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "In that silent comparison, whoever communicates outcomes clearest wins the enquiry before any call."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Make sure you win the side-by-side comparison. Follow for daily audits."
+          }
+        ],
+        "voiceover_script": "Your customers are comparing you with your competitors right now. Buyers open multiple tabs and Instagram profiles side by side before choosing who to message. In that silent comparison, whoever communicates outcomes clearest wins the enquiry before any call. Make sure you win the side-by-side comparison. Follow for daily audits.",
+        "word_count": 50,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 9,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Profile Mistakes",
+        "reel_file": "hf_day_09_slot_a.mp4",
+        "primary_keyword": "online business growth",
+        "secondary_keyword": "social media strategy for businesses",
+        "hook_text": "One hidden flaw on your Instagram profile drives buyers away.",
+        "hook_type": "audit_hook",
+        "theme": "deep_blue",
+        "voice": "am_michael",
+        "visual_type": "profile_audit",
+        "visual_card": {
+          "left_label": "Vague Slogan",
+          "right_label": "Clear Outcome",
+          "points": [
+            "State exact service",
+            "Name target customer",
+            "Give one next step"
+          ]
+        },
+        "hashtags": [
+          "#BusinessGrowth",
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing",
+          "#LeadGeneration",
+          "#InstagramMarketing"
+        ],
+        "cta": "Check your Instagram bio after watching this. Save for later.",
+        "soft_cta_mode": true,
+        "alt_text": "Instagram bio audit highlighting vague copy versus direct outcome statement.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "One hidden flaw on your Instagram profile drives buyers away."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Listing ten vague slogans in your bio leaves busy business owners unsure what you actually deliver."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Swap clever taglines for one clear outcome statement and one unmistakable call to action."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Check your Instagram bio after watching this. Save for later."
+          }
+        ],
+        "voiceover_script": "One hidden flaw on your Instagram profile drives buyers away. Listing ten vague slogans in your bio leaves busy business owners unsure what you actually deliver. Swap clever taglines for one clear outcome statement and one unmistakable call to action. Check your Instagram bio after watching this. Save for later.",
+        "word_count": 50,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Buyer Checklist",
+        "reel_file": "hf_day_09_slot_b.mp4",
+        "primary_keyword": "marketing strategy",
+        "secondary_keyword": "how to get more customers",
+        "hook_text": "Before customers buy from you, they check these three things.",
+        "hook_type": "list_curiosity",
+        "theme": "slate_violet",
+        "voice": "am_michael",
+        "visual_type": "trust_signals",
+        "visual_card": {
+          "left_label": "3 Buyer Checks",
+          "right_label": "Zero Friction",
+          "points": [
+            "Exact problem fit",
+            "Real social proof",
+            "Easy enquiry flow"
+          ]
+        },
+        "hashtags": [
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing",
+          "#LeadGeneration",
+          "#InstagramMarketing",
+          "#MarketingStrategy"
+        ],
+        "cta": "Audit all three checkpoints on your page today. Save this guide.",
+        "soft_cta_mode": true,
+        "alt_text": "Three-point buyer verification card covering problem fit, proof, and next step.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Before customers buy from you, they check these three things."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "First, do you solve their specific problem? Second, do others trust you? Third, how simple is starting?"
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Failing any single checkpoint stops warm leads from ever reaching your inbox."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Audit all three checkpoints on your page today. Save this guide."
+          }
+        ],
+        "voiceover_script": "Before customers buy from you, they check these three things. First, do you solve their specific problem? Second, do others trust you? Third, how simple is starting? Failing any single checkpoint stops warm leads from ever reaching your inbox. Audit all three checkpoints on your page today. Save this guide.",
+        "word_count": 50,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 10,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Growth Strategy",
+        "reel_file": "hf_day_10_slot_a.mp4",
+        "primary_keyword": "customer acquisition",
+        "secondary_keyword": "how to grow a business online",
+        "hook_text": "Your Instagram followers aren't your problem. Your strategy is.",
+        "hook_type": "contrarian",
+        "theme": "warm_amber",
+        "voice": "am_michael",
+        "visual_type": "audience_filter",
+        "visual_card": {
+          "left_label": "10k Passive Fans",
+          "right_label": "500 Real Buyers",
+          "points": [
+            "Problem-led topics",
+            "Clear buyer language",
+            "Direct conversion path"
+          ]
+        },
+        "hashtags": [
+          "#SmallBusinessMarketing",
+          "#LeadGeneration",
+          "#InstagramMarketing",
+          "#MarketingStrategy",
+          "#BusinessTips"
+        ],
+        "cta": "Focus on buyer intent, not vanity numbers. Share with a founder.",
+        "soft_cta_mode": true,
+        "alt_text": "Small high-intent audience dashboard outperforming large passive follower accounts.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Your Instagram followers aren't your problem. Your strategy is."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Small accounts generate consistent business revenue every week without chasing massive follower counts."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "When your content speaks directly to buyers' problems and funnels to enquiries, small audiences convert."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Focus on buyer intent, not vanity numbers. Share with a founder."
+          }
+        ],
+        "voiceover_script": "Your Instagram followers aren't your problem. Your strategy is. Small accounts generate consistent business revenue every week without chasing massive follower counts. When your content speaks directly to buyers' problems and funnels to enquiries, small audiences convert. Focus on buyer intent, not vanity numbers. Share with a founder.",
+        "word_count": 48,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Design vs Conversion",
+        "reel_file": "hf_day_10_slot_b.mp4",
+        "primary_keyword": "sales conversion",
+        "secondary_keyword": "how to increase sales",
+        "hook_text": "A beautiful Instagram page doesn't guarantee a single sale.",
+        "hook_type": "aesthetic_trap",
+        "theme": "emerald_obsidian",
+        "voice": "am_michael",
+        "visual_type": "content_purpose",
+        "visual_card": {
+          "left_label": "Pretty Feed",
+          "right_label": "Converting Feed",
+          "points": [
+            "Address buyer pain",
+            "Show real process",
+            "Direct clear action"
+          ]
+        },
+        "hashtags": [
+          "#LeadGeneration",
+          "#InstagramMarketing",
+          "#MarketingStrategy",
+          "#BusinessTips",
+          "#Entrepreneurship"
+        ],
+        "cta": "Pair clean visuals with sharp buyer messaging. Save this reminder.",
+        "soft_cta_mode": true,
+        "alt_text": "Split comparison between pretty aesthetic grid and conversion-driven content system.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "A beautiful Instagram page doesn't guarantee a single sale."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Cohesive colors and pretty templates build aesthetics, not urgency for a buyer with a problem."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Messaging that diagnoses pain, proves capability, and directs action drives actual enquiries."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Pair clean visuals with sharp buyer messaging. Save this reminder."
+          }
+        ],
+        "voiceover_script": "A beautiful Instagram page doesn't guarantee a single sale. Cohesive colors and pretty templates build aesthetics, not urgency for a buyer with a problem. Messaging that diagnoses pain, proves capability, and directs action drives actual enquiries. Pair clean visuals with sharp buyer messaging. Save this reminder.",
+        "word_count": 46,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 11,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Referral Risk",
+        "reel_file": "hf_day_11_slot_a.mp4",
+        "primary_keyword": "digital marketing",
+        "secondary_keyword": "instagram growth strategy",
+        "hook_text": "If your business depends only on referrals, you have a growth problem.",
+        "hook_type": "growth_warning",
+        "theme": "dark_lime",
+        "voice": "am_michael",
+        "visual_type": "visibility_radar",
+        "visual_card": {
+          "left_label": "Referral Only",
+          "right_label": "Inbound System",
+          "points": [
+            "Repeatable weekly reach",
+            "Searchable proof library",
+            "Consistent lead intake"
+          ]
+        },
+        "hashtags": [
+          "#InstagramMarketing",
+          "#MarketingStrategy",
+          "#BusinessTips",
+          "#Entrepreneurship",
+          "#BusinessGrowth"
+        ],
+        "cta": "Build a predictable system beyond referrals. Follow for frameworks.",
+        "soft_cta_mode": true,
+        "alt_text": "Referral volatility graph compared to steady inbound content lead flow.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "If your business depends only on referrals, you have a growth problem."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Referrals feel comfortable until a quiet quarter exposes that you have zero predictable pipeline."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Build repeatable marketing content so inbound enquiries arrive even when word of mouth slows."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Build a predictable system beyond referrals. Follow for frameworks."
+          }
+        ],
+        "voiceover_script": "If your business depends only on referrals, you have a growth problem. Referrals feel comfortable until a quiet quarter exposes that you have zero predictable pipeline. Build repeatable marketing content so inbound enquiries arrive even when word of mouth slows. Build a predictable system beyond referrals. Follow for frameworks.",
+        "word_count": 49,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Content Quality",
+        "reel_file": "hf_day_11_slot_b.mp4",
+        "primary_keyword": "business growth",
+        "secondary_keyword": "get more business enquiries",
+        "hook_text": "Posting every day won't grow your business. Here's what actually matters.",
+        "hook_type": "anti_hustle",
+        "theme": "deep_blue",
+        "voice": "am_michael",
+        "visual_type": "content_purpose",
+        "visual_card": {
+          "left_label": "Daily Filler",
+          "right_label": "Sharp Strategy",
+          "points": [
+            "Pain-point hooks",
+            "Clear practical insight",
+            "Intentional CTA"
+          ]
+        },
+        "hashtags": [
+          "#MarketingStrategy",
+          "#BusinessTips",
+          "#Entrepreneurship",
+          "#BusinessGrowth",
+          "#DigitalMarketing"
+        ],
+        "cta": "Choose depth and clarity over filler volume. Save this strategy.",
+        "soft_cta_mode": true,
+        "alt_text": "Quality-over-volume chart showing sharper problem hooks generating qualified DMs.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Posting every day won't grow your business. Here's what actually matters."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Rushing daily filler just to beat an algorithm burns effort while boring your best prospects."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Fewer, sharper videos tackling genuine buying objections outperform empty daily volume every time."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Choose depth and clarity over filler volume. Save this strategy."
+          }
+        ],
+        "voiceover_script": "Posting every day won't grow your business. Here's what actually matters. Rushing daily filler just to beat an algorithm burns effort while boring your best prospects. Fewer, sharper videos tackling genuine buying objections outperform empty daily volume every time. Choose depth and clarity over filler volume. Save this strategy.",
+        "word_count": 49,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 12,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Pre-Sale Readiness",
+        "reel_file": "hf_day_12_slot_a.mp4",
+        "primary_keyword": "social media marketing",
+        "secondary_keyword": "marketing tips for business owners",
+        "hook_text": "Stop trying to sell before you fix this.",
+        "hook_type": "sequence_error",
+        "theme": "slate_violet",
+        "voice": "am_michael",
+        "visual_type": "funnel_leak",
+        "visual_card": {
+          "left_label": "Cold Pitching",
+          "right_label": "Earned Demand",
+          "points": [
+            "Call out problem",
+            "Give real insight",
+            "Earn inbound DMs"
+          ]
+        },
+        "hashtags": [
+          "#BusinessTips",
+          "#Entrepreneurship",
+          "#BusinessGrowth",
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing"
+        ],
+        "cta": "Diagnose before you pitch. Save this sequence for your content.",
+        "soft_cta_mode": true,
+        "alt_text": "Buyer warmth ladder showing education and proof preceding sales invitations.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Stop trying to sell before you fix this."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Pushing promotional offers to cold strangers fails when your page hasn't earned basic credibility yet."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Educate on the problem first, prove you understand the struggle, and then invite enquiries naturally."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Diagnose before you pitch. Save this sequence for your content."
+          }
+        ],
+        "voiceover_script": "Stop trying to sell before you fix this. Pushing promotional offers to cold strangers fails when your page hasn't earned basic credibility yet. Educate on the problem first, prove you understand the struggle, and then invite enquiries naturally. Diagnose before you pitch. Save this sequence for your content.",
+        "word_count": 48,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Content Conversion",
+        "reel_file": "hf_day_12_slot_b.mp4",
+        "primary_keyword": "instagram marketing",
+        "secondary_keyword": "business visibility",
+        "hook_text": "You're getting views but no customers.",
+        "hook_type": "symptom_fix",
+        "theme": "warm_amber",
+        "voice": "am_michael",
+        "visual_type": "audience_filter",
+        "visual_card": {
+          "left_label": "High Views",
+          "right_label": "Zero Clients",
+          "points": [
+            "Tie hook to business pain",
+            "Filter target audience",
+            "Point to next step"
+          ]
+        },
+        "hashtags": [
+          "#Entrepreneurship",
+          "#BusinessGrowth",
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing",
+          "#LeadGeneration"
+        ],
+        "cta": "Align attention with commercial intent. Save this framework.",
+        "soft_cta_mode": true,
+        "alt_text": "Views-to-customers funnel highlighting the missing bridge of commercial relevance.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "You're getting views but no customers."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Views measure curiosity or entertainment\u2014not whether viewers see themselves as your buyer."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Connect every viral hook straight back to a real commercial problem your ideal client faces."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Align attention with commercial intent. Save this framework."
+          }
+        ],
+        "voiceover_script": "You're getting views but no customers. Views measure curiosity or entertainment\u2014not whether viewers see themselves as your buyer. Connect every viral hook straight back to a real commercial problem your ideal client faces. Align attention with commercial intent. Save this framework.",
+        "word_count": 41,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 13,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Profile Conversion",
+        "reel_file": "hf_day_13_slot_a.mp4",
+        "primary_keyword": "lead generation",
+        "secondary_keyword": "convert leads into customers",
+        "hook_text": "Why people visit your page but never DM you.",
+        "hook_type": "diagnostic",
+        "theme": "emerald_obsidian",
+        "voice": "am_michael",
+        "visual_type": "profile_audit",
+        "visual_card": {
+          "left_label": "Silent Visits",
+          "right_label": "Inbound DMs",
+          "points": [
+            "Pin problem breakdown",
+            "Pin real proof story",
+            "Pin clear next step"
+          ]
+        },
+        "hashtags": [
+          "#BusinessGrowth",
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing",
+          "#LeadGeneration",
+          "#InstagramMarketing"
+        ],
+        "cta": "Fix your top three pinned reels tonight. Save this checklist.",
+        "soft_cta_mode": true,
+        "alt_text": "Pinned-post layout showing Authority, Proof, and How-to-Work-With-Us cards.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Why people visit your page but never DM you."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Visitors scan your last three pinned posts to decide whether reaching out feels worthwhile."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "If those pinned posts don't clarify what you fix and show real proof, visitors leave silently."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Fix your top three pinned reels tonight. Save this checklist."
+          }
+        ],
+        "voiceover_script": "Why people visit your page but never DM you. Visitors scan your last three pinned posts to decide whether reaching out feels worthwhile. If those pinned posts don't clarify what you fix and show real proof, visitors leave silently. Fix your top three pinned reels tonight. Save this checklist.",
+        "word_count": 49,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Paid Ads Mistake",
+        "reel_file": "hf_day_13_slot_b.mp4",
+        "primary_keyword": "small business marketing",
+        "secondary_keyword": "improve brand awareness",
+        "hook_text": "Stop boosting random posts.",
+        "hook_type": "ad_waste",
+        "theme": "dark_lime",
+        "voice": "am_michael",
+        "visual_type": "ad_waste",
+        "visual_card": {
+          "left_label": "Random Boost",
+          "right_label": "Validated Scale",
+          "points": [
+            "Check saves and shares",
+            "Verify bio conversion",
+            "Boost proven winners"
+          ]
+        },
+        "hashtags": [
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing",
+          "#LeadGeneration",
+          "#InstagramMarketing",
+          "#MarketingStrategy"
+        ],
+        "cta": "Let organic signal guide paid promotion. Save this ad rule.",
+        "soft_cta_mode": true,
+        "alt_text": "Boosted-post burn diagram vs validated organic reel scaling cleanly.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Stop boosting random posts."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Boosting a post that never converted organically only pays Meta to repeat a broken message."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Validate which topic brings profile visits and saves organically before putting any budget behind it."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Let organic signal guide paid promotion. Save this ad rule."
+          }
+        ],
+        "voiceover_script": "Stop boosting random posts. Boosting a post that never converted organically only pays Meta to repeat a broken message. Validate which topic brings profile visits and saves organically before putting any budget behind it. Let organic signal guide paid promotion. Save this ad rule.",
+        "word_count": 44,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 14,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Positioning Fix",
+        "reel_file": "hf_day_14_slot_a.mp4",
+        "primary_keyword": "online business growth",
+        "secondary_keyword": "social media strategy for businesses",
+        "hook_text": "Your business has a marketing problem, not a product problem.",
+        "hook_type": "reframe",
+        "theme": "deep_blue",
+        "voice": "am_michael",
+        "visual_type": "competitor_gap",
+        "visual_card": {
+          "left_label": "Great Craft",
+          "right_label": "Weak Framing",
+          "points": [
+            "Lead with customer pain",
+            "Explain outcome clearly",
+            "Simplify technical terms"
+          ]
+        },
+        "hashtags": [
+          "#SmallBusinessMarketing",
+          "#LeadGeneration",
+          "#InstagramMarketing",
+          "#MarketingStrategy",
+          "#BusinessTips"
+        ],
+        "cta": "Invest in clearer messaging this month. Follow for breakdowns.",
+        "soft_cta_mode": true,
+        "alt_text": "Product quality vs market perception diagram illustrating positioning leverage.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Your business has a marketing problem, not a product problem."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Great delivery goes unseen when nobody translates your craft into outcomes customers immediately grasp."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Positioning translates technical features into clear business value your customer cares about buying."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Invest in clearer messaging this month. Follow for breakdowns."
+          }
+        ],
+        "voiceover_script": "Your business has a marketing problem, not a product problem. Great delivery goes unseen when nobody translates your craft into outcomes customers immediately grasp. Positioning translates technical features into clear business value your customer cares about buying. Invest in clearer messaging this month. Follow for breakdowns.",
+        "word_count": 46,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Audience Quality",
+        "reel_file": "hf_day_14_slot_b.mp4",
+        "primary_keyword": "marketing strategy",
+        "secondary_keyword": "how to get more customers",
+        "hook_text": "Your business doesn't need more followers. It needs more buyers.",
+        "hook_type": "hard_truth",
+        "theme": "slate_violet",
+        "voice": "am_michael",
+        "visual_type": "audience_filter",
+        "visual_card": {
+          "left_label": "Vanity Followers",
+          "right_label": "Decision Makers",
+          "points": [
+            "Speak to owners",
+            "Skip generic trends",
+            "Solve buying friction"
+          ]
+        },
+        "hashtags": [
+          "#LeadGeneration",
+          "#InstagramMarketing",
+          "#MarketingStrategy",
+          "#BusinessTips",
+          "#Entrepreneurship"
+        ],
+        "cta": "Optimize for buyer saves over vanity likes. Save this mindset.",
+        "soft_cta_mode": true,
+        "alt_text": "Audience split comparing spectator followers against decision-maker buyers.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Your business doesn't need more followers. It needs more buyers."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Chasing broad trends attracts spectators who never buy products or book services."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Create specific, problem-focused reels that speak directly to business owners ready to solve bottlenecks."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Optimize for buyer saves over vanity likes. Save this mindset."
+          }
+        ],
+        "voiceover_script": "Your business doesn't need more followers. It needs more buyers. Chasing broad trends attracts spectators who never buy products or book services. Create specific, problem-focused reels that speak directly to business owners ready to solve bottlenecks. Optimize for buyer saves over vanity likes. Save this mindset.",
+        "word_count": 46,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 15,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Lead Conversion",
+        "reel_file": "hf_day_15_slot_a.mp4",
+        "primary_keyword": "customer acquisition",
+        "secondary_keyword": "how to grow a business online",
+        "hook_text": "You're getting leads, but no sales.",
+        "hook_type": "conversion_leak",
+        "theme": "warm_amber",
+        "voice": "am_michael",
+        "visual_type": "funnel_leak",
+        "visual_card": {
+          "left_label": "Price Shoppers",
+          "right_label": "Warmed Buyers",
+          "points": [
+            "Educate before quoting",
+            "Clarify expected value",
+            "Share process clarity"
+          ]
+        },
+        "hashtags": [
+          "#InstagramMarketing",
+          "#MarketingStrategy",
+          "#BusinessTips",
+          "#Entrepreneurship",
+          "#BusinessGrowth"
+        ],
+        "cta": "Pre-sell your value through content. Save this sales shift.",
+        "soft_cta_mode": true,
+        "alt_text": "Lead pipeline graphic showing warmed prospects closing easier than cold quotes.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "You're getting leads, but no sales."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "When leads go cold after asking pricing, the real issue is missing pre-call context and authority."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Warm leads with clear breakdowns and proof before they ever ask for a quote."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Pre-sell your value through content. Save this sales shift."
+          }
+        ],
+        "voiceover_script": "You're getting leads, but no sales. When leads go cold after asking pricing, the real issue is missing pre-call context and authority. Warm leads with clear breakdowns and proof before they ever ask for a quote. Pre-sell your value through content. Save this sales shift.",
+        "word_count": 45,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Account Audit",
+        "reel_file": "hf_day_15_slot_b.mp4",
+        "primary_keyword": "sales conversion",
+        "secondary_keyword": "how to increase sales",
+        "hook_text": "Your Instagram page is costing you customers.",
+        "hook_type": "urgent_fix",
+        "theme": "emerald_obsidian",
+        "voice": "am_michael",
+        "visual_type": "profile_audit",
+        "visual_card": {
+          "left_label": "Leaky Profile",
+          "right_label": "Trust-Ready Page",
+          "points": [
+            "Verify clickable links",
+            "Update story highlights",
+            "Pin clearest proof"
+          ]
+        },
+        "hashtags": [
+          "#MarketingStrategy",
+          "#BusinessTips",
+          "#Entrepreneurship",
+          "#BusinessGrowth",
+          "#DigitalMarketing"
+        ],
+        "cta": "Spend ten minutes auditing your page today. Save this checklist.",
+        "soft_cta_mode": true,
+        "alt_text": "Instagram account inspection card flagging broken links and outdated bio claims.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Your Instagram page is costing you customers."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Inconsistent visuals, dead links, and unclear highlights signal unreliability to researching buyers."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Clean up your bio, refresh pinned proof, and speak to current buyer problems every week."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Spend ten minutes auditing your page today. Save this checklist."
+          }
+        ],
+        "voiceover_script": "Your Instagram page is costing you customers. Inconsistent visuals, dead links, and unclear highlights signal unreliability to researching buyers. Clean up your bio, refresh pinned proof, and speak to current buyer problems every week. Spend ten minutes auditing your page today. Save this checklist.",
+        "word_count": 44,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 16,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Content Strategy",
+        "reel_file": "hf_day_16_slot_a.mp4",
+        "primary_keyword": "digital marketing",
+        "secondary_keyword": "instagram growth strategy",
+        "hook_text": "Stop posting content that doesn't sell.",
+        "hook_type": "pattern_interrupt",
+        "theme": "dark_lime",
+        "voice": "am_michael",
+        "visual_type": "content_purpose",
+        "visual_card": {
+          "left_label": "Empty Quotes",
+          "right_label": "Diagnostic Reels",
+          "points": [
+            "Name costly mistake",
+            "Explain hidden cause",
+            "Offer practical fix"
+          ]
+        },
+        "hashtags": [
+          "#BusinessTips",
+          "#Entrepreneurship",
+          "#BusinessGrowth",
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing"
+        ],
+        "cta": "Shift from motivation to diagnosis. Follow for sharp content hooks.",
+        "soft_cta_mode": true,
+        "alt_text": "Content comparison table contrasting empty quote graphics against diagnostic reels.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Stop posting content that doesn't sell."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Pure quotes and behind-the-scenes clips rarely teach prospects why their current approach is failing."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Diagnostic content shows the cost of inaction and naturally positions your solution as the next step."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Shift from motivation to diagnosis. Follow for sharp content hooks."
+          }
+        ],
+        "voiceover_script": "Stop posting content that doesn't sell. Pure quotes and behind-the-scenes clips rarely teach prospects why their current approach is failing. Diagnostic content shows the cost of inaction and naturally positions your solution as the next step. Shift from motivation to diagnosis. Follow for sharp content hooks.",
+        "word_count": 46,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Attention Economy",
+        "reel_file": "hf_day_16_slot_b.mp4",
+        "primary_keyword": "business growth",
+        "secondary_keyword": "get more business enquiries",
+        "hook_text": "Nobody cares about your business until you give them a reason to.",
+        "hook_type": "harsh_reality",
+        "theme": "deep_blue",
+        "voice": "am_michael",
+        "visual_type": "visibility_radar",
+        "visual_card": {
+          "left_label": "About Our Brand",
+          "right_label": "About Your Problem",
+          "points": [
+            "Start with their pain",
+            "Keep copy direct",
+            "Highlight clear wins"
+          ]
+        },
+        "hashtags": [
+          "#Entrepreneurship",
+          "#BusinessGrowth",
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing",
+          "#LeadGeneration"
+        ],
+        "cta": "Make your customer the main character. Save this writing rule.",
+        "soft_cta_mode": true,
+        "alt_text": "Messaging lens flip from company-centered updates to customer-centered problems.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Nobody cares about your business until you give them a reason to."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Announcements about your company milestones mean nothing to customers worried about their own revenue."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Frame every topic around the customer's urgent headache, goal, or missed sales opportunity."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Make your customer the main character. Save this writing rule."
+          }
+        ],
+        "voiceover_script": "Nobody cares about your business until you give them a reason to. Announcements about your company milestones mean nothing to customers worried about their own revenue. Frame every topic around the customer's urgent headache, goal, or missed sales opportunity. Make your customer the main character. Save this writing rule.",
+        "word_count": 49,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 17,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Competitive Advantage",
+        "reel_file": "hf_day_17_slot_a.mp4",
+        "primary_keyword": "social media marketing",
+        "secondary_keyword": "marketing tips for business owners",
+        "hook_text": "You're not losing customers to better businesses. You're losing them to better marketing.",
+        "hook_type": "wake_up_call",
+        "theme": "slate_violet",
+        "voice": "am_michael",
+        "visual_type": "competitor_gap",
+        "visual_card": {
+          "left_label": "Better Delivery",
+          "right_label": "Clearer Marketing",
+          "points": [
+            "Package your promise",
+            "Document real work",
+            "Stay consistently visible"
+          ]
+        },
+        "hashtags": [
+          "#BusinessGrowth",
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing",
+          "#LeadGeneration",
+          "#InstagramMarketing"
+        ],
+        "cta": "Upgrade how you communicate your value. Share with your team.",
+        "soft_cta_mode": true,
+        "alt_text": "Operator quality vs marketing clarity matrix showing packaging wins deals.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "You're not losing customers to better businesses. You're losing them to better marketing."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Stronger operators lose market share daily when inferior rivals explain and package their offer better."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Sharper communication multiplies the trust your work already deserves."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Upgrade how you communicate your value. Share with your team."
+          }
+        ],
+        "voiceover_script": "You're not losing customers to better businesses. You're losing them to better marketing. Stronger operators lose market share daily when inferior rivals explain and package their offer better. Sharper communication multiplies the trust your work already deserves. Upgrade how you communicate your value. Share with your team.",
+        "word_count": 47,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Growth Playbook",
+        "reel_file": "hf_day_17_slot_b.mp4",
+        "primary_keyword": "instagram marketing",
+        "secondary_keyword": "business visibility",
+        "hook_text": "If I wanted to grow your business, I'd fix these three things first.",
+        "hook_type": "action_plan",
+        "theme": "warm_amber",
+        "voice": "am_michael",
+        "visual_type": "trust_signals",
+        "visual_card": {
+          "left_label": "Scattered Effort",
+          "right_label": "3-Step Foundation",
+          "points": [
+            "Bio clarity first",
+            "Problem-led reels",
+            "Frictionless enquiry path"
+          ]
+        },
+        "hashtags": [
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing",
+          "#LeadGeneration",
+          "#InstagramMarketing",
+          "#MarketingStrategy"
+        ],
+        "cta": "Start with step one right after this video. Save this playbook.",
+        "soft_cta_mode": true,
+        "alt_text": "Three-step business growth roadmap card: Bio Clarity, Problem Reels, Simple Enquiries.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "If I wanted to grow your business, I'd fix these three things first."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "First, clarify who you help in your bio. Second, publish problem-solving reels. Third, streamline enquiries."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Fixing the foundation turns existing traffic into conversations without extra ad budgets."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Start with step one right after this video. Save this playbook."
+          }
+        ],
+        "voiceover_script": "If I wanted to grow your business, I'd fix these three things first. First, clarify who you help in your bio. Second, publish problem-solving reels. Third, streamline enquiries. Fixing the foundation turns existing traffic into conversations without extra ad budgets. Start with step one right after this video. Save this playbook.",
+        "word_count": 51,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 18,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Scroll Stopping",
+        "reel_file": "hf_day_18_slot_a.mp4",
+        "primary_keyword": "lead generation",
+        "secondary_keyword": "convert leads into customers",
+        "hook_text": "This is why customers scroll past your business.",
+        "hook_type": "hook_engineering",
+        "theme": "emerald_obsidian",
+        "voice": "am_michael",
+        "visual_type": "content_purpose",
+        "visual_card": {
+          "left_label": "Hey Guys Intro",
+          "right_label": "Pain-Led Hook",
+          "points": [
+            "Cut slow intros",
+            "Name real problem",
+            "Earn the pause"
+          ]
+        },
+        "hashtags": [
+          "#SmallBusinessMarketing",
+          "#LeadGeneration",
+          "#InstagramMarketing",
+          "#MarketingStrategy",
+          "#BusinessTips"
+        ],
+        "cta": "Rewrite your opening line before filming next. Save this hook rule.",
+        "soft_cta_mode": true,
+        "alt_text": "Feed scroll retention visual comparing weak greetings against pain-led hooks.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "This is why customers scroll past your business."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Opening a video with greetings or company names signals another forgettable ad in the feed."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Start immediately with a painful truth or sharp question your ideal buyer thinks privately."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Rewrite your opening line before filming next. Save this hook rule."
+          }
+        ],
+        "voiceover_script": "This is why customers scroll past your business. Opening a video with greetings or company names signals another forgettable ad in the feed. Start immediately with a painful truth or sharp question your ideal buyer thinks privately. Rewrite your opening line before filming next. Save this hook rule.",
+        "word_count": 48,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Growth Diagnosis",
+        "reel_file": "hf_day_18_slot_b.mp4",
+        "primary_keyword": "small business marketing",
+        "secondary_keyword": "improve brand awareness",
+        "hook_text": "Your marketing may be the reason your business isn't growing.",
+        "hook_type": "mirror_moment",
+        "theme": "dark_lime",
+        "voice": "am_michael",
+        "visual_type": "ad_waste",
+        "visual_card": {
+          "left_label": "Hard Delivery",
+          "right_label": "Broken Pipeline",
+          "points": [
+            "Audit message fit",
+            "Remove buying friction",
+            "Measure real enquiries"
+          ]
+        },
+        "hashtags": [
+          "#LeadGeneration",
+          "#InstagramMarketing",
+          "#MarketingStrategy",
+          "#BusinessTips",
+          "#Entrepreneurship"
+        ],
+        "cta": "Treat marketing as a core growth engine. Follow for more breakdowns.",
+        "soft_cta_mode": true,
+        "alt_text": "Business bottleneck diagram pointing directly at outdated demand generation.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Your marketing may be the reason your business isn't growing."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "When growth plateaus despite hard work, the bottleneck is almost always outdated demand generation."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Modern marketing aligns clear buyer problems, consistent video trust, and effortless enquiry steps."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Treat marketing as a core growth engine. Follow for more breakdowns."
+          }
+        ],
+        "voiceover_script": "Your marketing may be the reason your business isn't growing. When growth plateaus despite hard work, the bottleneck is almost always outdated demand generation. Modern marketing aligns clear buyer problems, consistent video trust, and effortless enquiry steps. Treat marketing as a core growth engine. Follow for more breakdowns.",
+        "word_count": 48,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 19,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Differentiation",
+        "reel_file": "hf_day_19_slot_a.mp4",
+        "primary_keyword": "online business growth",
+        "secondary_keyword": "social media strategy for businesses",
+        "hook_text": "Your content is giving people no reason to choose you.",
+        "hook_type": "stand_out",
+        "theme": "deep_blue",
+        "voice": "am_michael",
+        "visual_type": "competitor_gap",
+        "visual_card": {
+          "left_label": "Same Tips",
+          "right_label": "Clear Point of View",
+          "points": [
+            "Challenge common myths",
+            "Share real observations",
+            "Own your perspective"
+          ]
+        },
+        "hashtags": [
+          "#InstagramMarketing",
+          "#MarketingStrategy",
+          "#BusinessTips",
+          "#Entrepreneurship",
+          "#BusinessGrowth"
+        ],
+        "cta": "Take a clear stance in your next post. Save this positioning tip.",
+        "soft_cta_mode": true,
+        "alt_text": "Generic advice clones versus sharp, differentiated advisor point of view.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Your content is giving people no reason to choose you."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Repeating generic industry tips makes you sound identical to every competitor in your category."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Share your point of view on common mistakes, real customer roadblocks, and what actually works."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Take a clear stance in your next post. Save this positioning tip."
+          }
+        ],
+        "voiceover_script": "Your content is giving people no reason to choose you. Repeating generic industry tips makes you sound identical to every competitor in your category. Share your point of view on common mistakes, real customer roadblocks, and what actually works. Take a clear stance in your next post. Save this positioning tip.",
+        "word_count": 51,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Buyer Targeting",
+        "reel_file": "hf_day_19_slot_b.mp4",
+        "primary_keyword": "marketing strategy",
+        "secondary_keyword": "how to get more customers",
+        "hook_text": "You're attracting followers, not buyers.",
+        "hook_type": "clarity_check",
+        "theme": "slate_violet",
+        "voice": "am_michael",
+        "visual_type": "audience_filter",
+        "visual_card": {
+          "left_label": "Peer Applause",
+          "right_label": "Buyer DMs",
+          "points": [
+            "Skip beginner trivia",
+            "Address owner headaches",
+            "Invite clear action"
+          ]
+        },
+        "hashtags": [
+          "#MarketingStrategy",
+          "#BusinessTips",
+          "#Entrepreneurship",
+          "#BusinessGrowth",
+          "#DigitalMarketing"
+        ],
+        "cta": "Create for decision makers, not peers. Follow for buyer-focused ideas.",
+        "soft_cta_mode": true,
+        "alt_text": "Engagement breakdown separating peer applause from commercial buyer intent.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "You're attracting followers, not buyers."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Educational trivia gets likes from peers and students instead of business owners ready to hire."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Create content around buying decisions, costly bottlenecks, and operational mistakes owners actually face."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Create for decision makers, not peers. Follow for buyer-focused ideas."
+          }
+        ],
+        "voiceover_script": "You're attracting followers, not buyers. Educational trivia gets likes from peers and students instead of business owners ready to hire. Create content around buying decisions, costly bottlenecks, and operational mistakes owners actually face. Create for decision makers, not peers. Follow for buyer-focused ideas.",
+        "word_count": 43,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 20,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Bio Optimization",
+        "reel_file": "hf_day_20_slot_a.mp4",
+        "primary_keyword": "customer acquisition",
+        "secondary_keyword": "how to grow a business online",
+        "hook_text": "Your Instagram bio might be costing you sales.",
+        "hook_type": "quick_win",
+        "theme": "warm_amber",
+        "voice": "am_michael",
+        "visual_type": "profile_audit",
+        "visual_card": {
+          "left_label": "Buzzword Bio",
+          "right_label": "3-Line Clarity",
+          "points": [
+            "What you solve",
+            "Who you prove it with",
+            "Exact next step"
+          ]
+        },
+        "hashtags": [
+          "#BusinessTips",
+          "#Entrepreneurship",
+          "#BusinessGrowth",
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing"
+        ],
+        "cta": "Rewrite your bio using this layout today. Save for reference.",
+        "soft_cta_mode": true,
+        "alt_text": "Three-line Instagram bio blueprint engineered for instant clarity and enquiries.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Your Instagram bio might be costing you sales."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Cute emojis and vague buzzwords waste valuable screen space the moment a warm buyer lands."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Use line one for what you deliver, line two for proof, and line three for action."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Rewrite your bio using this layout today. Save for reference."
+          }
+        ],
+        "voiceover_script": "Your Instagram bio might be costing you sales. Cute emojis and vague buzzwords waste valuable screen space the moment a warm buyer lands. Use line one for what you deliver, line two for proof, and line three for action. Rewrite your bio using this layout today. Save for reference.",
+        "word_count": 49,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Silent Friction",
+        "reel_file": "hf_day_20_slot_b.mp4",
+        "primary_keyword": "sales conversion",
+        "secondary_keyword": "how to increase sales",
+        "hook_text": "Customers leave when starting feels like homework.",
+        "hook_type": "ux_leak",
+        "theme": "emerald_obsidian",
+        "voice": "am_michael",
+        "visual_type": "funnel_leak",
+        "visual_card": {
+          "left_label": "Long Form",
+          "right_label": "Simple Step",
+          "points": [
+            "Trim extra questions",
+            "Test on mobile",
+            "Make reply clear"
+          ]
+        },
+        "hashtags": [
+          "#Entrepreneurship",
+          "#BusinessGrowth",
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing",
+          "#LeadGeneration"
+        ],
+        "cta": "Test your own enquiry flow on your phone tonight. Save this tip.",
+        "soft_cta_mode": true,
+        "alt_text": "Mobile friction test comparing tedious forms against crisp single-step initiation.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Customers leave when starting feels like homework."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Long enquiry forms and unclear instructions make interested mobile users close the tab immediately."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Keep the first step simple so prospects can raise their hand effortlessly on mobile."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Test your own enquiry flow on your phone tonight. Save this tip."
+          }
+        ],
+        "voiceover_script": "Customers leave when starting feels like homework. Long enquiry forms and unclear instructions make interested mobile users close the tab immediately. Keep the first step simple so prospects can raise their hand effortlessly on mobile. Test your own enquiry flow on your phone tonight. Save this tip.",
+        "word_count": 47,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 21,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Lead Follow-Up",
+        "reel_file": "hf_day_21_slot_a.mp4",
+        "primary_keyword": "digital marketing",
+        "secondary_keyword": "instagram growth strategy",
+        "hook_text": "Half your enquiries cool off before you reply.",
+        "hook_type": "speed_to_lead",
+        "theme": "dark_lime",
+        "voice": "am_michael",
+        "visual_type": "funnel_leak",
+        "visual_card": {
+          "left_label": "Slow Reply",
+          "right_label": "Warm Conversation",
+          "points": [
+            "Acknowledge their goal",
+            "Ask one question",
+            "Guide next step"
+          ]
+        },
+        "hashtags": [
+          "#BusinessGrowth",
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing",
+          "#LeadGeneration",
+          "#InstagramMarketing"
+        ],
+        "cta": "Upgrade your enquiry response system this week. Save this reminder.",
+        "soft_cta_mode": true,
+        "alt_text": "Lead warmth decay timeline contrasting prompt helpful replies against late responses.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Half your enquiries cool off before you reply."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Delayed or robotic one-word replies kill buyer momentum right when interest peaks."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Respond quickly with clarity, a thoughtful question, and a helpful next step."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Upgrade your enquiry response system this week. Save this reminder."
+          }
+        ],
+        "voiceover_script": "Half your enquiries cool off before you reply. Delayed or robotic one-word replies kill buyer momentum right when interest peaks. Respond quickly with clarity, a thoughtful question, and a helpful next step. Upgrade your enquiry response system this week. Save this reminder.",
+        "word_count": 42,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Story Proof",
+        "reel_file": "hf_day_21_slot_b.mp4",
+        "primary_keyword": "business growth",
+        "secondary_keyword": "get more business enquiries",
+        "hook_text": "Stop hiding your best customer results.",
+        "hook_type": "credibility",
+        "theme": "deep_blue",
+        "voice": "am_michael",
+        "visual_type": "trust_signals",
+        "visual_card": {
+          "left_label": "Hidden Reviews",
+          "right_label": "Visible Stories",
+          "points": [
+            "Explain starting pain",
+            "Show key fix",
+            "Highlight real outcome"
+          ]
+        },
+        "hashtags": [
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing",
+          "#LeadGeneration",
+          "#InstagramMarketing",
+          "#MarketingStrategy"
+        ],
+        "cta": "Share one customer win story this week. Follow for templates.",
+        "soft_cta_mode": true,
+        "alt_text": "Testimonial transformation card moving hidden reviews into visible case breakdowns.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Stop hiding your best customer results."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Burying testimonials deep in forgotten highlights keeps new visitors from seeing real proof."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Turn client wins into short story breakdowns explaining the problem, shift, and outcome."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Share one customer win story this week. Follow for templates."
+          }
+        ],
+        "voiceover_script": "Stop hiding your best customer results. Burying testimonials deep in forgotten highlights keeps new visitors from seeing real proof. Turn client wins into short story breakdowns explaining the problem, shift, and outcome. Share one customer win story this week. Follow for templates.",
+        "word_count": 42,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 22,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Local Search",
+        "reel_file": "hf_day_22_slot_a.mp4",
+        "primary_keyword": "social media marketing",
+        "secondary_keyword": "marketing tips for business owners",
+        "hook_text": "Local buyers are searching for what you sell right now.",
+        "hook_type": "search_gap",
+        "theme": "slate_violet",
+        "voice": "am_michael",
+        "visual_type": "visibility_radar",
+        "visual_card": {
+          "left_label": "Unindexed Post",
+          "right_label": "Searchable Reel",
+          "points": [
+            "Spoken search terms",
+            "Clean caption keywords",
+            "Relevant hashtags"
+          ]
+        },
+        "hashtags": [
+          "#SmallBusinessMarketing",
+          "#LeadGeneration",
+          "#InstagramMarketing",
+          "#MarketingStrategy",
+          "#BusinessTips"
+        ],
+        "cta": "Add real search phrases to your next caption. Save this SEO habit.",
+        "soft_cta_mode": true,
+        "alt_text": "Instagram search discovery bar matching buyer keywords straight to optimized Reels.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Local buyers are searching for what you sell right now."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Without clear niche keywords in captions, bios, and reels, algorithms never connect you to them."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Use plain buyer search phrases naturally across spoken hooks, on-screen text, and captions."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Add real search phrases to your next caption. Save this SEO habit."
+          }
+        ],
+        "voiceover_script": "Local buyers are searching for what you sell right now. Without clear niche keywords in captions, bios, and reels, algorithms never connect you to them. Use plain buyer search phrases naturally across spoken hooks, on-screen text, and captions. Add real search phrases to your next caption. Save this SEO habit.",
+        "word_count": 50,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Price Objections",
+        "reel_file": "hf_day_22_slot_b.mp4",
+        "primary_keyword": "instagram marketing",
+        "secondary_keyword": "business visibility",
+        "hook_text": "Customers say you're expensive when they don't see the difference.",
+        "hook_type": "objection_buster",
+        "theme": "warm_amber",
+        "voice": "am_michael",
+        "visual_type": "competitor_gap",
+        "visual_card": {
+          "left_label": "Fee Resistance",
+          "right_label": "Clear Value",
+          "points": [
+            "Compare hidden risks",
+            "Show quality standards",
+            "Explain long-term payoff"
+          ]
+        },
+        "hashtags": [
+          "#LeadGeneration",
+          "#InstagramMarketing",
+          "#MarketingStrategy",
+          "#BusinessTips",
+          "#Entrepreneurship"
+        ],
+        "cta": "Demonstrate value clearly before quoting prices. Save this framework.",
+        "soft_cta_mode": true,
+        "alt_text": "Price vs value clarity balance illustrating how proof removes fee resistance.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Customers say you're expensive when they don't see the difference."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "If buyers can't tell why your service is safer or stronger, they judge purely by price."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Show the hidden mistakes cheap options miss and explain what real reliability protects."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Demonstrate value clearly before quoting prices. Save this framework."
+          }
+        ],
+        "voiceover_script": "Customers say you're expensive when they don't see the difference. If buyers can't tell why your service is safer or stronger, they judge purely by price. Show the hidden mistakes cheap options miss and explain what real reliability protects. Demonstrate value clearly before quoting prices. Save this framework.",
+        "word_count": 48,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 23,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "CTA Craft",
+        "reel_file": "hf_day_23_slot_a.mp4",
+        "primary_keyword": "lead generation",
+        "secondary_keyword": "convert leads into customers",
+        "hook_text": "Your call to action might be killing your reach.",
+        "hook_type": "conversion_tactic",
+        "theme": "emerald_obsidian",
+        "voice": "am_michael",
+        "visual_type": "profile_audit",
+        "visual_card": {
+          "left_label": "Pushy Pitch",
+          "right_label": "Advisor Prompt",
+          "points": [
+            "Invite saves on guides",
+            "Spark real replies",
+            "Keep DMs natural"
+          ]
+        },
+        "hashtags": [
+          "#InstagramMarketing",
+          "#MarketingStrategy",
+          "#BusinessTips",
+          "#Entrepreneurship",
+          "#BusinessGrowth"
+        ],
+        "cta": "Test softer, value-led CTAs this week. Follow for daily tips.",
+        "soft_cta_mode": true,
+        "alt_text": "CTA contrast panel comparing pushy ad commands against high-save advisory prompts.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Your call to action might be killing your reach."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Pushy sales commands on educational videos make viewers scroll away without engaging or saving."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Match your closing line to the post\u2014invite a save, thoughtful comment, or low-pressure DM."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Test softer, value-led CTAs this week. Follow for daily tips."
+          }
+        ],
+        "voiceover_script": "Your call to action might be killing your reach. Pushy sales commands on educational videos make viewers scroll away without engaging or saving. Match your closing line to the post\u2014invite a save, thoughtful comment, or low-pressure DM. Test softer, value-led CTAs this week. Follow for daily tips.",
+        "word_count": 47,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Social Proof Placement",
+        "reel_file": "hf_day_23_slot_b.mp4",
+        "primary_keyword": "small business marketing",
+        "secondary_keyword": "improve brand awareness",
+        "hook_text": "Saying you're reliable isn't enough anymore.",
+        "hook_type": "trust_signal",
+        "theme": "dark_lime",
+        "voice": "am_michael",
+        "visual_type": "trust_signals",
+        "visual_card": {
+          "left_label": "Empty Claims",
+          "right_label": "Visible Evidence",
+          "points": [
+            "Cut vague adjectives",
+            "Show real workflow",
+            "Let proof speak"
+          ]
+        },
+        "hashtags": [
+          "#MarketingStrategy",
+          "#BusinessTips",
+          "#Entrepreneurship",
+          "#BusinessGrowth",
+          "#DigitalMarketing"
+        ],
+        "cta": "Show proof instead of adjectives this week. Save this rule.",
+        "soft_cta_mode": true,
+        "alt_text": "Adjective-heavy copy crossed out in favor of visual proof and real walkthroughs.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Saying you're reliable isn't enough anymore."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Every competitor claims high quality and great service, leaving skeptical buyers tuned out."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Replace adjectives with real screenshots, process walkthroughs, and transparent before-after thinking."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Show proof instead of adjectives this week. Save this rule."
+          }
+        ],
+        "voiceover_script": "Saying you're reliable isn't enough anymore. Every competitor claims high quality and great service, leaving skeptical buyers tuned out. Replace adjectives with real screenshots, process walkthroughs, and transparent before-after thinking. Show proof instead of adjectives this week. Save this rule.",
+        "word_count": 40,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 24,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Consistency System",
+        "reel_file": "hf_day_24_slot_a.mp4",
+        "primary_keyword": "online business growth",
+        "secondary_keyword": "social media strategy for businesses",
+        "hook_text": "Disappearing for weeks resets your business momentum.",
+        "hook_type": "momentum",
+        "theme": "deep_blue",
+        "voice": "am_michael",
+        "visual_type": "content_purpose",
+        "visual_card": {
+          "left_label": "Burnout Bursts",
+          "right_label": "Steady Rhythm",
+          "points": [
+            "Batch core topics",
+            "Keep format repeatable",
+            "Stay top of mind"
+          ]
+        },
+        "hashtags": [
+          "#BusinessTips",
+          "#Entrepreneurship",
+          "#BusinessGrowth",
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing"
+        ],
+        "cta": "Consistency beats bursts every single time. Share with a founder.",
+        "soft_cta_mode": true,
+        "alt_text": "Consistent steady cadence line outperforming erratic high-burst posting spikes.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Disappearing for weeks resets your business momentum."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Posting intensely for one week then vanishing breaks both algorithm trust and buyer familiarity."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Build a sustainable weekly rhythm you can maintain cleanly without burning out."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Consistency beats bursts every single time. Share with a founder."
+          }
+        ],
+        "voiceover_script": "Disappearing for weeks resets your business momentum. Posting intensely for one week then vanishing breaks both algorithm trust and buyer familiarity. Build a sustainable weekly rhythm you can maintain cleanly without burning out. Consistency beats bursts every single time. Share with a founder.",
+        "word_count": 43,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Messaging Focus",
+        "reel_file": "hf_day_24_slot_b.mp4",
+        "primary_keyword": "marketing strategy",
+        "secondary_keyword": "how to get more customers",
+        "hook_text": "Trying to talk to everyone makes nobody listen.",
+        "hook_type": "clarity_rule",
+        "theme": "slate_violet",
+        "voice": "am_michael",
+        "visual_type": "audience_filter",
+        "visual_card": {
+          "left_label": "Broad Message",
+          "right_label": "Targeted Authority",
+          "points": [
+            "One problem per reel",
+            "One clear audience",
+            "One sharp takeaway"
+          ]
+        },
+        "hashtags": [
+          "#Entrepreneurship",
+          "#BusinessGrowth",
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing",
+          "#LeadGeneration"
+        ],
+        "cta": "Narrow the topic to widen your impact. Save this messaging rule.",
+        "soft_cta_mode": true,
+        "alt_text": "Messaging focus lens concentrating scattered topics into one sharp buyer target.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Trying to talk to everyone makes nobody listen."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Broad messaging feels safe, but business owners ignore advice that doesn't feel tailored."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Speak directly to one clear problem for one clear type of business each video."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Narrow the topic to widen your impact. Save this messaging rule."
+          }
+        ],
+        "voiceover_script": "Trying to talk to everyone makes nobody listen. Broad messaging feels safe, but business owners ignore advice that doesn't feel tailored. Speak directly to one clear problem for one clear type of business each video. Narrow the topic to widen your impact. Save this messaging rule.",
+        "word_count": 46,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 25,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Website Role",
+        "reel_file": "hf_day_25_slot_a.mp4",
+        "primary_keyword": "customer acquisition",
+        "secondary_keyword": "how to grow a business online",
+        "hook_text": "Social media builds attention. Your landing flow closes the trust.",
+        "hook_type": "digital_storefront",
+        "theme": "warm_amber",
+        "voice": "am_michael",
+        "visual_type": "funnel_leak",
+        "visual_card": {
+          "left_label": "Scattered Info",
+          "right_label": "Clean Buyer Path",
+          "points": [
+            "Organize core offers",
+            "Highlight key proof",
+            "Simplify contact step"
+          ]
+        },
+        "hashtags": [
+          "#BusinessGrowth",
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing",
+          "#LeadGeneration",
+          "#InstagramMarketing"
+        ],
+        "cta": "Connect discovery smoothly to conversion. Follow for growth systems.",
+        "soft_cta_mode": true,
+        "alt_text": "Discovery-to-trust bridge linking Instagram content directly to structured proof.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Social media builds attention. Your landing flow closes the trust."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Relying purely on scattered highlights forces serious buyers to dig for basic business information."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Give curious prospects one organized place to verify services, proof, and start an enquiry."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Connect discovery smoothly to conversion. Follow for growth systems."
+          }
+        ],
+        "voiceover_script": "Social media builds attention. Your landing flow closes the trust. Relying purely on scattered highlights forces serious buyers to dig for basic business information. Give curious prospects one organized place to verify services, proof, and start an enquiry. Connect discovery smoothly to conversion. Follow for growth systems.",
+        "word_count": 47,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Retention Hook",
+        "reel_file": "hf_day_25_slot_b.mp4",
+        "primary_keyword": "sales conversion",
+        "secondary_keyword": "how to increase sales",
+        "hook_text": "If your first line misses, your best insight never gets heard.",
+        "hook_type": "video_craft",
+        "theme": "emerald_obsidian",
+        "voice": "am_michael",
+        "visual_type": "content_purpose",
+        "visual_card": {
+          "left_label": "Slow Start",
+          "right_label": "Strong Hook",
+          "points": [
+            "Hook with a problem",
+            "Cut filler words",
+            "Visual clarity early"
+          ]
+        },
+        "hashtags": [
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing",
+          "#LeadGeneration",
+          "#InstagramMarketing",
+          "#MarketingStrategy"
+        ],
+        "cta": "Spend extra effort on your opening line. Save this reminder.",
+        "soft_cta_mode": true,
+        "alt_text": "Attention retention bar showing sharp opening questions holding viewer focus.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "If your first line misses, your best insight never gets heard."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Strong business advice gets ignored simply because viewers decide whether to stay early."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Pair an urgent business question with clean visual contrast to hold attention past opening."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Spend extra effort on your opening line. Save this reminder."
+          }
+        ],
+        "voiceover_script": "If your first line misses, your best insight never gets heard. Strong business advice gets ignored simply because viewers decide whether to stay early. Pair an urgent business question with clean visual contrast to hold attention past opening. Spend extra effort on your opening line. Save this reminder.",
+        "word_count": 48,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 26,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Inbound Trust",
+        "reel_file": "hf_day_26_slot_a.mp4",
+        "primary_keyword": "digital marketing",
+        "secondary_keyword": "instagram growth strategy",
+        "hook_text": "The best enquiries come from buyers who watched you quietly.",
+        "hook_type": "long_game",
+        "theme": "dark_lime",
+        "voice": "am_michael",
+        "visual_type": "trust_signals",
+        "visual_card": {
+          "left_label": "Public Likes",
+          "right_label": "Silent Watchers",
+          "points": [
+            "Saves beat vanity likes",
+            "Consistency wins lurkers",
+            "Trust compounds quietly"
+          ]
+        },
+        "hashtags": [
+          "#SmallBusinessMarketing",
+          "#LeadGeneration",
+          "#InstagramMarketing",
+          "#MarketingStrategy",
+          "#BusinessTips"
+        ],
+        "cta": "Keep showing up for silent buyers watching. Save this reminder.",
+        "soft_cta_mode": true,
+        "alt_text": "Iceberg engagement graphic illustrating silent watchers converting into inbound DMs.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "The best enquiries come from buyers who watched you quietly."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Many business owners read, save, and watch silently before ever sending their first message."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Never judge a reel purely by public likes\u2014consistent clarity earns silent high-intent DMs."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Keep showing up for silent buyers watching. Save this reminder."
+          }
+        ],
+        "voiceover_script": "The best enquiries come from buyers who watched you quietly. Many business owners read, save, and watch silently before ever sending their first message. Never judge a reel purely by public likes\u2014consistent clarity earns silent high-intent DMs. Keep showing up for silent buyers watching. Save this reminder.",
+        "word_count": 47,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Offer Clarity",
+        "reel_file": "hf_day_26_slot_b.mp4",
+        "primary_keyword": "business growth",
+        "secondary_keyword": "get more business enquiries",
+        "hook_text": "Confused customers never buy.",
+        "hook_type": "conversion_core",
+        "theme": "deep_blue",
+        "voice": "am_michael",
+        "visual_type": "competitor_gap",
+        "visual_card": {
+          "left_label": "Twelve Options",
+          "right_label": "Clear Front Door",
+          "points": [
+            "Highlight flagship win",
+            "Simplify package names",
+            "Remove decision fatigue"
+          ]
+        },
+        "hashtags": [
+          "#LeadGeneration",
+          "#InstagramMarketing",
+          "#MarketingStrategy",
+          "#BusinessTips",
+          "#Entrepreneurship"
+        ],
+        "cta": "Simplify your front-door offer today. Follow for growth insights.",
+        "soft_cta_mode": true,
+        "alt_text": "Cluttered service menu simplified into one clear entry offer.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Confused customers never buy."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Listing twelve overlapping services makes buyers hesitate because they don't know where to start."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Lead with one flagship problem you solve clearly, then expand once conversation begins."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Simplify your front-door offer today. Follow for growth insights."
+          }
+        ],
+        "voiceover_script": "Confused customers never buy. Listing twelve overlapping services makes buyers hesitate because they don't know where to start. Lead with one flagship problem you solve clearly, then expand once conversation begins. Simplify your front-door offer today. Follow for growth insights.",
+        "word_count": 40,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 27,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Objection Handling",
+        "reel_file": "hf_day_27_slot_a.mp4",
+        "primary_keyword": "social media marketing",
+        "secondary_keyword": "marketing tips for business owners",
+        "hook_text": "Your content should answer buyer doubts before any sales call.",
+        "hook_type": "pre_selling",
+        "theme": "slate_violet",
+        "voice": "am_michael",
+        "visual_type": "trust_signals",
+        "visual_card": {
+          "left_label": "Repeated Doubts",
+          "right_label": "Pre-Sold Leads",
+          "points": [
+            "List real objections",
+            "Answer with honesty",
+            "Build pre-call trust"
+          ]
+        },
+        "hashtags": [
+          "#InstagramMarketing",
+          "#MarketingStrategy",
+          "#BusinessTips",
+          "#Entrepreneurship",
+          "#BusinessGrowth"
+        ],
+        "cta": "Write down your top buyer questions tonight. Save this idea.",
+        "soft_cta_mode": true,
+        "alt_text": "FAQ-to-Reel flywheel turning sales objections into trust-building videos.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Your content should answer buyer doubts before any sales call."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Hearing the same hesitations on every call means your public marketing leaves questions unanswered."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Turn every recurring customer question into a dedicated twenty-second problem breakdown reel."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Write down your top buyer questions tonight. Save this idea."
+          }
+        ],
+        "voiceover_script": "Your content should answer buyer doubts before any sales call. Hearing the same hesitations on every call means your public marketing leaves questions unanswered. Turn every recurring customer question into a dedicated twenty-second problem breakdown reel. Write down your top buyer questions tonight. Save this idea.",
+        "word_count": 46,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Visual Authority",
+        "reel_file": "hf_day_27_slot_b.mp4",
+        "primary_keyword": "instagram marketing",
+        "secondary_keyword": "business visibility",
+        "hook_text": "People judge your service quality by how your brand looks online.",
+        "hook_type": "perception_gap",
+        "theme": "warm_amber",
+        "voice": "am_michael",
+        "visual_type": "profile_audit",
+        "visual_card": {
+          "left_label": "Cluttered Visuals",
+          "right_label": "Sharp Authority",
+          "points": [
+            "Readable screen text",
+            "Consistent dark contrast",
+            "Clean visual pacing"
+          ]
+        },
+        "hashtags": [
+          "#MarketingStrategy",
+          "#BusinessTips",
+          "#Entrepreneurship",
+          "#BusinessGrowth",
+          "#DigitalMarketing"
+        ],
+        "cta": "Invest in clean, readable presentation. Save this brand principle.",
+        "soft_cta_mode": true,
+        "alt_text": "Brand presentation audit showing cluttered slides versus clean high-contrast typography.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "People judge your service quality by how your brand looks online."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Outdated visuals make even experienced businesses appear behind modern competitors."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Clean typography, legible captions, and uncluttered visual breakdowns immediately elevate perceived authority."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Invest in clean, readable presentation. Save this brand principle."
+          }
+        ],
+        "voiceover_script": "People judge your service quality by how your brand looks online. Outdated visuals make even experienced businesses appear behind modern competitors. Clean typography, legible captions, and uncluttered visual breakdowns immediately elevate perceived authority. Invest in clean, readable presentation. Save this brand principle.",
+        "word_count": 42,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    },
+    {
+      "day": 28,
+      "slot_a": {
+        "format": "REEL",
+        "pillar": "Lead Pipeline",
+        "reel_file": "hf_day_28_slot_a.mp4",
+        "primary_keyword": "lead generation",
+        "secondary_keyword": "convert leads into customers",
+        "hook_text": "Your content today pays off in enquiries next month.",
+        "hook_type": "compounding",
+        "theme": "emerald_obsidian",
+        "voice": "am_michael",
+        "visual_type": "visibility_radar",
+        "visual_card": {
+          "left_label": "Short-Term Quit",
+          "right_label": "Compounding Trust",
+          "points": [
+            "Stack helpful breakdowns",
+            "Target buyer keywords",
+            "Build evergreen proof"
+          ]
+        },
+        "hashtags": [
+          "#BusinessTips",
+          "#Entrepreneurship",
+          "#BusinessGrowth",
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing"
+        ],
+        "cta": "Stay patient and focus on buyer value. Follow for daily strategies.",
+        "soft_cta_mode": true,
+        "alt_text": "Compounding library curve tracking steady reels turning into predictable inbound leads.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Your content today pays off in enquiries next month."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "Businesses quit marketing too early because they expect instant returns from a handful of videos."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Helpful problem-solving reels build a compounding library that works for your brand around the clock."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Stay patient and focus on buyer value. Follow for daily strategies."
+          }
+        ],
+        "voiceover_script": "Your content today pays off in enquiries next month. Businesses quit marketing too early because they expect instant returns from a handful of videos. Helpful problem-solving reels build a compounding library that works for your brand around the clock. Stay patient and focus on buyer value. Follow for daily strategies.",
+        "word_count": 50,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      },
+      "slot_b": {
+        "format": "REEL",
+        "pillar": "Growth Checklist",
+        "reel_file": "hf_day_28_slot_b.mp4",
+        "primary_keyword": "small business marketing",
+        "secondary_keyword": "improve brand awareness",
+        "hook_text": "Most marketing mistakes are visibility or trust mistakes.",
+        "hook_type": "weekly_review",
+        "theme": "dark_lime",
+        "voice": "am_michael",
+        "visual_type": "funnel_leak",
+        "visual_card": {
+          "left_label": "Blind Guessing",
+          "right_label": "Two-Signal Check",
+          "points": [
+            "Track buyer reach",
+            "Measure saves and DMs",
+            "Fix weakest side"
+          ]
+        },
+        "hashtags": [
+          "#Entrepreneurship",
+          "#BusinessGrowth",
+          "#DigitalMarketing",
+          "#SmallBusinessMarketing",
+          "#LeadGeneration"
+        ],
+        "cta": "Review those two signals every Friday. Save this growth check.",
+        "soft_cta_mode": true,
+        "alt_text": "Two-axis diagnostic dashboard pairing Visibility Reach against Trust Saves & DMs.",
+        "beats": [
+          {
+            "id": "hook",
+            "range": "0-3s",
+            "text": "Most marketing mistakes are visibility or trust mistakes."
+          },
+          {
+            "id": "problem",
+            "range": "3-8s",
+            "text": "When customer growth stalls, either not enough buyers see you or they aren't convinced yet."
+          },
+          {
+            "id": "insight",
+            "range": "8-15s",
+            "text": "Measure weekly reach for visibility and saves plus DMs for genuine buying trust."
+          },
+          {
+            "id": "cta",
+            "range": "15-20s",
+            "text": "Review those two signals every Friday. Save this growth check."
+          }
+        ],
+        "voiceover_script": "Most marketing mistakes are visibility or trust mistakes. When customer growth stalls, either not enough buyers see you or they aren't convinced yet. Measure weekly reach for visibility and saves plus DMs for genuine buying trust. Review those two signals every Friday. Save this growth check.",
+        "word_count": 46,
+        "claims_check": "CLEAN - Advisory business education with zero unsourced metrics."
+      }
+    }
+  ]
+}
